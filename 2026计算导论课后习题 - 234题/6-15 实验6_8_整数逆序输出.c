@@ -9,6 +9,14 @@
 
 void reverse(int n)
 {
-    
+	int ret = 0, div = 10;
+	do
+	{
+		ret = n%div;
+		n /= div;
+		printf("%d",ret);
+		ret = 0;
+	}while(n>0);
+
 }
 // @pintia code=end
